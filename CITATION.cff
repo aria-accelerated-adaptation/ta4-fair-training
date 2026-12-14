@@ -5,7 +5,7 @@
 # ensuring that the author list and other fields remain accurate.
 
 cff-version: 1.2.0
-title: FIXME
+title: FAIR for ARIA Accelerated Adaptation
 message: >-
   Please cite this lesson using the information in this file
   when you refer to it in publications, and/or if you
@@ -13,10 +13,18 @@ message: >-
   training material.
 type: dataset
 authors:
-  - given-names: FIXME
-    family-names: FIXME
+  - given-names: 'Tamora'
+    family-names: 'James'
+    email: 't.d.james@sheffield.ac.uk'
+    affiliation: University of Sheffield
+    orcid: 'https://orcid.org/0000-0003-1363-4742'
+repository-code: 'https://github.com/aria-accelerated-adaptation/ta4-fair-training'
 abstract: >-
-  FIXME Replace this with a short abstract describing the
-  lesson, e.g. its target audience and main intended
-  learning objectives.
+  Training in FAIR and reproducible research software skills developed
+  for the ARIA Accelerated Adaptation TA1 project teams.
+keywords:
+  - carpentries
+  - fair4rs
+  - university of sheffield
+  - aria ta4
 license: CC-BY-4.0
