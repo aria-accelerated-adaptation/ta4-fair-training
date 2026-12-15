@@ -18,6 +18,10 @@ exercises: 2 # FIXME exercise time in minutes
 
 ## Introduction
 
+<!-- TODO -->
+
+::::::::::::::::::::::::::::::::::::: keypoints
+
 ### What are the FAIR principles for research software?
 
 - Applying the FAIR principles to research software and workflows enhances transparency, reusability and reproducibility.
