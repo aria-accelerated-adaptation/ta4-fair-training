@@ -211,8 +211,7 @@
 
     <div id="flush-collapsecurrent" class="accordion-collapse collapse show" data-bs-parent="#accordionFlushcurrent">
       <div class="accordion-body">
-        <ul><li><a href="#data-sets">Data Sets</a></li>
-<li><a href="#software-setup">Software Setup</a></li>
+        <ul><li><a href="#software-setup">Software Setup</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
 
@@ -222,7 +221,7 @@
 <div class="accordion accordion-flush" id="accordionFlush2">
   <div class="accordion-item">
     <div class="accordion-header" id="flush-heading2">
-        <a href="introduction.html">1. Using Markdown</a>
+        <a href="introduction.html">1. Introduction to FAIR principles for research software</a>
     </div><!--/div.accordion-header-->
 
   </div><!--/div.accordion-item-->
@@ -274,45 +273,97 @@
       </div>
       <!-- content for large screens -->
       <div class="d-none d-sm-none d-md-block">
-        <a class="chapter-link float-end" href="introduction.html" rel="next">Next: Using Markdown... <i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>
+        <a class="chapter-link float-end" href="introduction.html" rel="next">Next: Introduction to FAIR principles for... <i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>
       </div>
       <hr></nav><main id="main-content" class="main-content"><h1 class="schedule-heading">Summary and Setup</h1>
       
 
-<p>This is a new lesson built with <a href="https://carpentries.github.io/sandpaper-docs" class="external-link">The Carpentries
-Workbench</a>.</p>
+<p>This course teaches skills to support <a href="https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/accelerated-adaptation" class="external-link">ARIA
+Accelerated Adaptation</a> researchers to produce FAIR and reproducible
+workflows for their analyses.</p>
+<section><h2 class="section-heading" id="course-summary">Course summary<a class="anchor" aria-label="anchor" href="#course-summary"></a></h2>
+<hr class="half-width"><p>This course is based on the <a href="https://rse.shef.ac.uk/training/fair4rs/" class="external-link">FAIR<sup>2</sup> for
+Research Software training course</a>.</p>
+<div class="section level3">
+<h3 id="course-outline">Course outline<a class="anchor" aria-label="anchor" href="#course-outline"></a></h3>
+<ul><li>Introduction to the FAIR principles for research software</li>
+<li>Software accessibility and reuse
+<ul><li>Describing and depositing software</li>
+<li>Digital Object Identifiers</li>
+<li>Software licenses</li>
+</ul></li>
+<li>Coding best practices
+<ul><li>Code design</li>
+<li>Version control</li>
+<li>Documentation</li>
+</ul></li>
+<li>Tools for reproducibility
+<ul><li>Reproducible computational environments</li>
+<li>Containerised workflows</li>
+</ul></li>
+</ul><p><br></p>
+<div id="learning-outcomes" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div id="learning-outcomes" class="callout-inner">
+<h3 class="callout-title">Learning outcomes</h3>
+<div class="callout-content">
+<p>After completing this course, participants should be able to:</p>
+<ul><li>Describe the FAIR principles and how they apply to research software
+and workflows</li>
+<li>Describe, identify and license their research software and workflows
+to enhance long term sustainability and reuse</li>
+<li>Write clean, well-structured, and efficient code that is easier to
+read and maintain</li>
+<li>Document software effectively, making it accessible and
+understandable to others, promoting reproducibility, maintainability,
+and increased research impact</li>
+<li>Use version control to track the development of their research
+software and to collaborate with fellow researchers</li>
+<li>Understand how computational environments can be used to isolate and
+record dependencies to enhance the reusability and reproducibility of
+research software</li>
+</ul></div>
+</div>
+</div>
 <!--
 Place links that you need to refer to multiple times across pages here. Delete
 any links that you are not going to use.
  -->
+</div>
+</section><section id="setup"><!--
+## Data Sets
 
-
-      <section id="setup"><p>FIXME: Setup instructions live in this document. Please specify the
-tools and the data sets the Learner needs to have installed.</p>
-<section><h2 class="section-heading" id="data-sets">Data Sets<a class="anchor" aria-label="anchor" href="#data-sets"></a></h2>
-<hr class="half-width"><!--
 FIXME: place any data you want learners to use in `episodes/data` and then use
        a relative link ( [data zip file](data/lesson-data.zip) ) to provide a
        link to it, replacing the example.com link.
---><p>Download the <a href="https://example.com/FIXME" class="external-link">data zip file</a>
-and unzip it to your Desktop</p>
-</section><section><h2 class="section-heading" id="software-setup">Software Setup<a class="anchor" aria-label="anchor" href="#software-setup"></a></h2>
-<hr class="half-width"><div id="details" class="callout discussion">
+
+Download the [data zip file](https://example.com/FIXME) and unzip it to your Desktop
+--><section><h2 class="section-heading" id="software-setup">Software Setup<a class="anchor" aria-label="anchor" href="#software-setup"></a></h2>
+<hr class="half-width"><div id="note" class="callout discussion">
 <div class="callout-square">
 <i class="callout-icon" data-feather="message-circle"></i>
 </div>
 <span class="callout-header">Discussion</span>
-<div id="details" class="callout-inner">
-<h3 class="callout-title">Details</h3>
+<div id="note" class="callout-inner">
+<h3 class="callout-title">Note</h3>
 <div class="callout-content">
-<p>Setup for different systems can be presented in dropdown menus via a
-<code>spoiler</code> tag. They will join to this discussion block, so
-you can give a general overview of the software used in this lesson here
-and fill out the individual operating systems (and potentially add more,
-e.g. online setup) in the solutions blocks.</p>
+<p>Throughout this course we will present examples of either
+<strong>Python</strong> or <strong>R</strong> code to illustrate key
+concepts. The concepts, however, are general, and can be adapted to
+other languages.</p>
+<p><a href="https://python.org" class="external-link">Python</a> is a popular general-purpose
+language widely used in research computing.</p>
+<p>The <a href="https://cran.rstudio.com/" class="external-link">R programming language</a> is
+a statistical package designed for data exploration, visualization, and
+data analysis. The most popular tool for working with R is <a href="https://posit.co/download/rstudio-desktop/" class="external-link">RStudio
+Desktop</a>.</p>
 </div>
 </div>
 </div>
+<p>FIXME: Add git setup instructions</p>
 <div id="accordionSpoiler1" class="accordion spoiler-accordion accordion-flush">
 <div class="accordion-item">
 <button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler1" aria-expanded="false" aria-controls="collapseSpoiler1">
@@ -323,7 +374,34 @@ e.g. online setup) in the solutions blocks.</p>
 </button>
 <div id="collapseSpoiler1" class="accordion-collapse collapse" aria-labelledby="headingSpoiler1" data-bs-parent="#accordionSpoiler1">
 <div class="accordion-body">
-<p>Use PuTTY</p>
+<div class="section level4">
+<h4 id="command-line">Command line<a class="anchor" aria-label="anchor" href="#command-line"></a></h4>
+<p>Use Command Prompt or PowerShell.</p>
+<ul><li>Located in Start Menu, or by typing “cmd” or “powershell” in the
+search bar.</li>
+<li>Basic commands: <code>dir</code> (list files), <code>cd</code>
+(change directory), <code>cls</code> (clear screen).</li>
+</ul></div>
+<div class="section level4">
+<h4 id="text-editor">Text editor<a class="anchor" aria-label="anchor" href="#text-editor"></a></h4>
+<p><a href="https://code.visualstudio.com/" class="external-link">Visual Studio Code</a> is a
+free, open-source editor with excellent support for Python, R, and many
+other languages. To enable syntax highlighting and IntelliSense
+(autocompletion and tooltips), install the <a href="https://marketplace.visualstudio.com/items?itemName=ms-python.python" class="external-link">Python
+extension</a> and/or the <a href="https://marketplace.visualstudio.com/items?itemName=REditorSupport.r" class="external-link">R
+extension</a> from the VS Code Marketplace.</p>
+</div>
+<div class="section level4">
+<h4 id="python">Python<a class="anchor" aria-label="anchor" href="#python"></a></h4>
+<p>See the <a href="https://docs.python.org/3/using/windows.html" class="external-link">using
+Python on Windows</a> guide in the Python documentation. <a href="https://www.python.org/downloads/windows/" class="external-link">Python Releases for
+Windows</a> are available at <a href="https://python.org" class="external-link">Python.org</a>.</p>
+</div>
+<div class="section level4">
+<h4 id="r">R<a class="anchor" aria-label="anchor" href="#r"></a></h4>
+<p><a href="https://cran.rstudio.com/bin/windows/" class="external-link">Download R for
+Windows</a>.</p>
+</div>
 </div>
 </div>
 </div>
@@ -338,7 +416,35 @@ e.g. online setup) in the solutions blocks.</p>
 </button>
 <div id="collapseSpoiler2" class="accordion-collapse collapse" aria-labelledby="headingSpoiler2" data-bs-parent="#accordionSpoiler2">
 <div class="accordion-body">
-<p>Use Terminal.app</p>
+<div class="section level4">
+<h4 id="command-line-1">Command line<a class="anchor" aria-label="anchor" href="#command-line-1"></a></h4>
+<p>Use Terminal.app.</p>
+<ul><li>Located in Applications → Utilities → Terminal, or open using
+<code>Cmd+Space</code> and type “Terminal”.</li>
+<li>Basic commands: <code>ls</code> (list files), <code>cd</code>
+(change directory), <code>clear</code> (clear screen).</li>
+</ul></div>
+<div class="section level4">
+<h4 id="text-editor-1">Text editor<a class="anchor" aria-label="anchor" href="#text-editor-1"></a></h4>
+<p><a href="https://code.visualstudio.com/" class="external-link">Visual Studio Code</a> is a
+free, open-source editor with excellent support for Python, R, and many
+other languages. To enable syntax highlighting and IntelliSense
+(autocompletion and tooltips), install the <a href="https://marketplace.visualstudio.com/items?itemName=ms-python.python" class="external-link">Python
+extension</a> and/or the <a href="https://marketplace.visualstudio.com/items?itemName=REditorSupport.r" class="external-link">R
+extension</a> from the VS Code Marketplace.</p>
+<p>TextEdit is installed by default on macOS.</p>
+</div>
+<div class="section level4">
+<h4 id="python-1">Python<a class="anchor" aria-label="anchor" href="#python-1"></a></h4>
+<p>See the <a href="https://docs.python.org/3/using/mac.html" class="external-link">using
+Python on a Mac</a> guide in the Python documentation.</p>
+</div>
+<div class="section level4">
+<h4 id="r-1">R<a class="anchor" aria-label="anchor" href="#r-1"></a></h4>
+<p><a href="https://cran.rstudio.com/bin/macosx/" class="external-link">Download R for
+macOS</a> and <a href="https://posit.co/download/rstudio-desktop/" class="external-link">RStudio
+Desktop</a>.</p>
+</div>
 </div>
 </div>
 </div>
@@ -353,7 +459,66 @@ e.g. online setup) in the solutions blocks.</p>
 </button>
 <div id="collapseSpoiler3" class="accordion-collapse collapse" aria-labelledby="headingSpoiler3" data-bs-parent="#accordionSpoiler3">
 <div class="accordion-body">
-<p>Use Terminal</p>
+<div class="section level4">
+<h4 id="command-line-interface">Command line interface<a class="anchor" aria-label="anchor" href="#command-line-interface"></a></h4>
+<p>Use Terminal.</p>
+<ul><li>Open with <code>Ctrl+Alt+T</code> or find it in application menu
+(often called “Terminal”, or GNOME Terminal”).</li>
+<li>Basic commands: <code>ls</code> (list files), <code>cd</code>
+(change directory), <code>clear</code> (clear screen).</li>
+</ul></div>
+<div class="section level4">
+<h4 id="text-editor-2">Text editor<a class="anchor" aria-label="anchor" href="#text-editor-2"></a></h4>
+<p><a href="https://code.visualstudio.com/" class="external-link">Visual Studio Code</a> is a
+free, open-source editor with excellent support for Python, R, and many
+other languages. To enable syntax highlighting and IntelliSense
+(autocompletion and tooltips), install the <a href="https://marketplace.visualstudio.com/items?itemName=ms-python.python" class="external-link">Python
+extension</a> and/or the <a href="https://marketplace.visualstudio.com/items?itemName=REditorSupport.r" class="external-link">R
+extension</a> from the VS Code Marketplace.</p>
+<p>GNOME Text Editor is the default editor on Ubuntu 22.10 and later.
+Other distributions ship alternatives such as Gedit or Kate.</p>
+</div>
+<div class="section level4">
+<h4 id="python-2">Python<a class="anchor" aria-label="anchor" href="#python-2"></a></h4>
+<p>See the <a href="https://docs.python.org/3/using/unix.html" class="external-link">using
+Python on Unix platforms</a> guide in the Python documentation.</p>
+</div>
+<div class="section level4">
+<h4 id="r-2">R<a class="anchor" aria-label="anchor" href="#r-2"></a></h4>
+<p><a href="https://cran.rstudio.com/" class="external-link">Download R for Linux</a> and <a href="https://posit.co/download/rstudio-desktop/" class="external-link">RStudio
+Desktop</a>.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="accordionSpoiler4" class="accordion spoiler-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button spoiler-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpoiler4" aria-expanded="false" aria-controls="collapseSpoiler4">
+  <h3 class="accordion-header" id="headingSpoiler4">
+  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="eye"></i></div>
+  Web-based
+  </h3>
+</button>
+<div id="collapseSpoiler4" class="accordion-collapse collapse" aria-labelledby="headingSpoiler4" data-bs-parent="#accordionSpoiler4">
+<div class="accordion-body">
+<div class="section level4">
+<h4 id="google-colab">Google Colab<a class="anchor" aria-label="anchor" href="#google-colab"></a></h4>
+<p><a href="https://colab.research.google.com/" class="external-link">Google Colab</a> is a
+browser-based cloud notebook service.</p>
+</div>
+<div class="section level4">
+<h4 id="vscode-web">VSCode Web<a class="anchor" aria-label="anchor" href="#vscode-web"></a></h4>
+<p><a href="https://code.visualstudio.com/docs/editor/vscode-web" class="external-link">Visual
+Studio Code for the Web</a> is a browser-based development environment,
+available at <a href="https://vscode.dev/" class="external-link">vscode.dev</a>.</p>
+</div>
+<div class="section level4">
+<h4 id="posit-cloud">Posit Cloud<a class="anchor" aria-label="anchor" href="#posit-cloud"></a></h4>
+<p><a href="https://posit.cloud/" class="external-link">Posit Cloud</a> provides an online
+platform for using RStudio IDE or Jupyter Notebooks directly from your
+browser.</p>
+</div>
 </div>
 </div>
 </div>
@@ -367,7 +532,7 @@ any links that you are not going to use.
       </div>
       <!-- content for large screens -->
       <div class="d-none d-sm-none d-md-block">
-        <a class="chapter-link float-end" href="introduction.html" rel="next">Next: Using Markdown... <i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>
+        <a class="chapter-link float-end" href="introduction.html" rel="next">Next: Introduction to FAIR principles for... <i aria-hidden="true" class="small-arrow" data-feather="arrow-right"></i></a>
       </div>
     </nav></div>
 <!-- END  : inst/pkgdown/templates/content-syllabus.html -->
